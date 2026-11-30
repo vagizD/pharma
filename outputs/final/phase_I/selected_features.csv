@@ -1,0 +1,43 @@
+feature
+num_drugs
+exclusion_count
+therapeutic_area_Blood and immune
+therapeutic_area_Circulatory
+therapeutic_area_Digestive
+therapeutic_area_Endocrine and metabolic
+therapeutic_area_External causes
+therapeutic_area_Eye
+therapeutic_area_Genitourinary
+therapeutic_area_Health status and encounters
+therapeutic_area_Infectious and parasitic
+therapeutic_area_Injury and poisoning
+therapeutic_area_Mental and behavioral
+therapeutic_area_Musculoskeletal
+therapeutic_area_Neoplasms
+therapeutic_area_Nervous system
+therapeutic_area_Perinatal
+therapeutic_area_Pregnancy and childbirth
+therapeutic_area_Respiratory
+therapeutic_area_Signs and symptoms
+therapeutic_area_Skin
+eligibility_svd_1
+eligibility_svd_2
+eligibility_svd_3
+eligibility_svd_4
+eligibility_svd_5
+eligibility_svd_6
+eligibility_svd_8
+eligibility_svd_10
+eligibility_svd_11
+eligibility_svd_12
+eligibility_svd_13
+eligibility_svd_14
+eligibility_svd_16
+eligibility_svd_17
+eligibility_svd_18
+eligibility_svd_21
+eligibility_svd_23
+eligibility_svd_24
+eligibility_svd_25
+eligibility_svd_29
+eligibility_svd_30

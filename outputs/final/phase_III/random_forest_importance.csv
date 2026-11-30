@@ -1,0 +1,44 @@
+feature,gini_importance
+eligibility_svd_2,0.10068725868810671
+eligibility_svd_32,0.04204381837758678
+eligibility_svd_6,0.040138297594528735
+eligibility_svd_5,0.03773245085118637
+eligibility_svd_17,0.03699293361249696
+eligibility_svd_10,0.035448171241349656
+eligibility_svd_15,0.033596418232595904
+therapeutic_area_Neoplasms,0.03287009690409146
+eligibility_svd_20,0.03240982064878942
+eligibility_svd_12,0.032315825505462456
+eligibility_svd_7,0.03159867483478518
+eligibility_svd_9,0.030922203083336923
+eligibility_svd_14,0.03054534587425824
+eligibility_svd_25,0.02954217418822307
+eligibility_svd_29,0.02943680512006472
+eligibility_svd_4,0.029236502604649016
+eligibility_svd_30,0.028772379574958477
+eligibility_svd_18,0.02834192572231083
+eligibility_svd_31,0.028291265397601423
+eligibility_svd_21,0.028268407149743692
+eligibility_svd_27,0.028031371348786423
+eligibility_svd_19,0.02772225881433369
+eligibility_svd_22,0.027606342822805836
+eligibility_svd_8,0.027226828136830326
+eligibility_svd_26,0.027055487475100826
+eligibility_svd_1,0.025978645921549824
+eligibility_svd_28,0.02572894069493743
+criteria_word_count,0.02306559720634935
+exclusion_count,0.021482095646737233
+inclusion_count,0.015467656821163658
+therapeutic_area_Endocrine and metabolic,0.008981502230884269
+num_drugs,0.008272356254189301
+combination_proxy,0.004275795896114791
+therapeutic_area_Respiratory,0.004117079939529136
+therapeutic_area_Mental and behavioral,0.001940736603023511
+therapeutic_area_Musculoskeletal,0.001266250922953028
+therapeutic_area_Health status and encounters,0.0010132042052491646
+therapeutic_area_Skin,0.0009163562937582305
+therapeutic_area_Injury and poisoning,0.0003684290223626936
+therapeutic_area_Eye,0.00015762431931837096
+therapeutic_area_Perinatal,0.0001346642178969156
+therapeutic_area_Congenital,0.0
+therapeutic_area_Ear,0.0

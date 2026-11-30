@@ -1,0 +1,43 @@
+feature,gini_importance
+eligibility_svd_2,0.10537402578924479
+eligibility_svd_12,0.06702299383518708
+eligibility_svd_21,0.05506956329135271
+eligibility_svd_14,0.05073611322195157
+eligibility_svd_29,0.04703574003095227
+eligibility_svd_4,0.04491422992643852
+eligibility_svd_16,0.044550365002019726
+eligibility_svd_8,0.04397869280887862
+eligibility_svd_3,0.042825262807547365
+eligibility_svd_30,0.0417633364258051
+eligibility_svd_5,0.04096618693851076
+eligibility_svd_11,0.040460353869378095
+eligibility_svd_13,0.03932586808715155
+eligibility_svd_17,0.039002458973885525
+eligibility_svd_6,0.03884223261024289
+eligibility_svd_18,0.03474950674646064
+eligibility_svd_23,0.033006579477624316
+eligibility_svd_24,0.032848830197482165
+eligibility_svd_10,0.03192589416988462
+eligibility_svd_1,0.03121315800587865
+eligibility_svd_25,0.030111902556988732
+exclusion_count,0.01872078692230346
+therapeutic_area_Neoplasms,0.014546274963155666
+num_drugs,0.0071496734557214186
+therapeutic_area_Blood and immune,0.006334944294365876
+therapeutic_area_Endocrine and metabolic,0.005313657640631759
+therapeutic_area_Injury and poisoning,0.0034569648771235325
+therapeutic_area_Infectious and parasitic,0.0019526082397164051
+therapeutic_area_Health status and encounters,0.0018753606748231645
+therapeutic_area_Eye,0.001345963667187794
+therapeutic_area_Digestive,0.0010706779017999166
+therapeutic_area_Circulatory,0.0008245206674259788
+therapeutic_area_Genitourinary,0.0006770391313073503
+therapeutic_area_Respiratory,0.0004955485004037447
+therapeutic_area_Nervous system,0.00031927256221248707
+therapeutic_area_Mental and behavioral,0.00015491333580296287
+therapeutic_area_Skin,3.84983931529361e-05
+therapeutic_area_Musculoskeletal,2.50885981383317e-19
+therapeutic_area_External causes,0.0
+therapeutic_area_Signs and symptoms,0.0
+therapeutic_area_Perinatal,0.0
+therapeutic_area_Pregnancy and childbirth,0.0

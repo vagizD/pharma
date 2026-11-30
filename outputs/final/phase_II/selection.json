@@ -1,0 +1,16 @@
+{
+  "phase": "II",
+  "model": "random_forest",
+  "mean_cv_average_precision": 0.6860956551326145,
+  "explanation_method": "shap",
+  "candidate_cv_average_precision": {
+    "logistic_l1": 0.6624502631879748,
+    "logistic_l2": 0.6632398852152848,
+    "random_forest": 0.6860956551326145,
+    "lightgbm": 0.6656457061879152
+  },
+  "best_parameters": {
+    "embedded": "passthrough",
+    "model__max_depth": null
+  }
+}

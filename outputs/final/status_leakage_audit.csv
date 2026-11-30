@@ -1,0 +1,92 @@
+phase,split,status,label,n
+I,test,"active, not recruiting",0,8
+I,test,"active, not recruiting",1,39
+I,test,completed,0,50
+I,test,completed,1,274
+I,test,recruiting,0,2
+I,test,recruiting,1,5
+I,test,suspended,0,1
+I,test,terminated,0,168
+I,test,terminated,1,9
+I,test,unknown status,0,7
+I,test,unknown status,1,20
+I,test,withdrawn,0,44
+I,train,"active, not recruiting",0,1
+I,train,"active, not recruiting",1,8
+I,train,completed,0,151
+I,train,completed,1,554
+I,train,suspended,0,2
+I,train,terminated,0,269
+I,train,terminated,1,13
+I,train,unknown status,1,16
+I,train,withdrawn,0,29
+I,train,withdrawn,1,1
+I,valid,completed,0,17
+I,valid,completed,1,63
+I,valid,terminated,0,29
+I,valid,terminated,1,1
+I,valid,unknown status,0,2
+I,valid,unknown status,1,3
+I,valid,withdrawn,0,2
+II,test,"active, not recruiting",0,35
+II,test,"active, not recruiting",1,110
+II,test,completed,0,244
+II,test,completed,1,728
+II,test,not yet recruiting,0,1
+II,test,recruiting,0,2
+II,test,recruiting,1,11
+II,test,suspended,0,7
+II,test,terminated,0,362
+II,test,terminated,1,10
+II,test,unknown status,0,19
+II,test,unknown status,1,59
+II,test,withdrawn,0,66
+II,train,"active, not recruiting",1,25
+II,train,completed,0,1040
+II,train,completed,1,1796
+II,train,suspended,0,1
+II,train,terminated,0,937
+II,train,terminated,1,28
+II,train,unknown status,0,43
+II,train,unknown status,1,64
+II,train,withdrawn,0,70
+II,train,withdrawn,1,1
+II,valid,"active, not recruiting",0,2
+II,valid,"active, not recruiting",1,3
+II,valid,completed,0,120
+II,valid,completed,1,194
+II,valid,terminated,0,98
+II,valid,terminated,1,4
+II,valid,unknown status,0,5
+II,valid,unknown status,1,7
+II,valid,withdrawn,0,13
+III,test,"active, not recruiting",0,24
+III,test,"active, not recruiting",1,102
+III,test,completed,0,119
+III,test,completed,1,720
+III,test,recruiting,1,2
+III,test,suspended,0,1
+III,test,suspended,1,1
+III,test,terminated,0,119
+III,test,terminated,1,3
+III,test,unknown status,0,13
+III,test,unknown status,1,31
+III,test,withdrawn,0,11
+III,train,"active, not recruiting",0,8
+III,train,"active, not recruiting",1,9
+III,train,completed,0,652
+III,train,completed,1,1960
+III,train,suspended,0,2
+III,train,terminated,0,362
+III,train,terminated,1,18
+III,train,unknown status,0,35
+III,train,unknown status,1,34
+III,train,withdrawn,0,14
+III,valid,"active, not recruiting",1,3
+III,valid,completed,0,74
+III,valid,completed,1,222
+III,valid,terminated,0,38
+III,valid,terminated,1,2
+III,valid,unknown status,0,2
+III,valid,unknown status,1,2
+III,valid,withdrawn,0,1

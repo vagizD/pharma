@@ -1,0 +1,44 @@
+feature
+num_drugs
+combination_proxy
+criteria_word_count
+inclusion_count
+exclusion_count
+therapeutic_area_Congenital
+therapeutic_area_Ear
+therapeutic_area_Endocrine and metabolic
+therapeutic_area_Eye
+therapeutic_area_Health status and encounters
+therapeutic_area_Injury and poisoning
+therapeutic_area_Mental and behavioral
+therapeutic_area_Musculoskeletal
+therapeutic_area_Neoplasms
+therapeutic_area_Perinatal
+therapeutic_area_Respiratory
+therapeutic_area_Skin
+eligibility_svd_1
+eligibility_svd_2
+eligibility_svd_4
+eligibility_svd_5
+eligibility_svd_6
+eligibility_svd_7
+eligibility_svd_8
+eligibility_svd_9
+eligibility_svd_10
+eligibility_svd_12
+eligibility_svd_14
+eligibility_svd_15
+eligibility_svd_17
+eligibility_svd_18
+eligibility_svd_19
+eligibility_svd_20
+eligibility_svd_21
+eligibility_svd_22
+eligibility_svd_25
+eligibility_svd_26
+eligibility_svd_27
+eligibility_svd_28
+eligibility_svd_29
+eligibility_svd_30
+eligibility_svd_31
+eligibility_svd_32

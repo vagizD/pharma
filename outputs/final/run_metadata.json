@@ -1,0 +1,74 @@
+{
+  "top_revision": "d1f5c4af4fe3fc1d967f226811fafbf46a51e2bc",
+  "top_csv_sha256": {
+    "phase_I_train.csv": "4db18b0f1469f215ed828c814acd6ed18ca3b7b49ae13483252553767f1a057a",
+    "phase_I_valid.csv": "a170fca5f42781c98a3bf892bc81a46695c7c88810e4712555d6c68bd1765f44",
+    "phase_I_test.csv": "85f614499bda8a8190152d99ff2799d06f8919cdd700572cd3f42bd86375d0f7",
+    "phase_II_train.csv": "23e767816483b53ffad04c1e570d7ad4192e09a314ac0dd52375443c2afe2e39",
+    "phase_II_valid.csv": "c5905bfc5b646e30321bd8e671d7bd946b8fb1dfe5c30a74bb29fa40e2a711e7",
+    "phase_II_test.csv": "6e829c430ce1e397993dfc003f522f9e8089a6b13117800ff7943a252423ea91",
+    "phase_III_train.csv": "b3e3c40a93d4c1ee3cd02a93d509f74dafafb5b219aac976ec62ac9c626df9ee",
+    "phase_III_valid.csv": "8fc1d2a900e595685dc447dea0a2dd5bb9d500288b1c53166780da789f30cda2",
+    "phase_III_test.csv": "537f0648c617bd4a25b05a98f4cd2ba77989a214655eb0be345a4dec5ee0db38"
+  },
+  "random_seed": 42,
+  "hint_prediction_revision": "81e1861c03acb3e01d2d99b932c7d8b55d57e149",
+  "registry_mode": "required",
+  "registry_matches": 11601,
+  "registry_errors": [],
+  "registry_sha256": "5bed10170ebc50e6867aa7b2f9d69800dc4c4772e085268d135b8159f512c6f3",
+  "archived_snapshots_sha256": null,
+  "prestart_snapshot_phase_rows": 17,
+  "strict_prestart": false,
+  "verified_time": false,
+  "phase_models": [
+    {
+      "phase": "I",
+      "model": "random_forest",
+      "mean_cv_average_precision": 0.7500938016644053,
+      "explanation_method": "shap",
+      "candidate_cv_average_precision": {
+        "logistic_l1": 0.7162797227522656,
+        "logistic_l2": 0.7059340267641134,
+        "random_forest": 0.7500938016644053,
+        "lightgbm": 0.7279154367278229
+      },
+      "best_parameters": {
+        "embedded": "passthrough",
+        "model__max_depth": 8
+      }
+    },
+    {
+      "phase": "II",
+      "model": "random_forest",
+      "mean_cv_average_precision": 0.6860956551326145,
+      "explanation_method": "shap",
+      "candidate_cv_average_precision": {
+        "logistic_l1": 0.6624502631879748,
+        "logistic_l2": 0.6632398852152848,
+        "random_forest": 0.6860956551326145,
+        "lightgbm": 0.6656457061879152
+      },
+      "best_parameters": {
+        "embedded": "passthrough",
+        "model__max_depth": null
+      }
+    },
+    {
+      "phase": "III",
+      "model": "random_forest",
+      "mean_cv_average_precision": 0.8451510953752017,
+      "explanation_method": "shap",
+      "candidate_cv_average_precision": {
+        "logistic_l1": 0.8061789534409215,
+        "logistic_l2": 0.8071532268007854,
+        "random_forest": 0.8451510953752017,
+        "lightgbm": 0.8342497401383643
+      },
+      "best_parameters": {
+        "embedded": "passthrough",
+        "model__max_depth": 16
+      }
+    }
+  ]
+}
