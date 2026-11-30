@@ -67,6 +67,10 @@ Strict pre-start mode evaluates only trials with eligible records and uses archi
 
 ## Data and references
 
+The project approach (`Project2_Final_Approach.pdf`) specifies TOP, ClinicalTrials.gov, and HINT. The assignment slides (`Project 2.pptx`) provide the project context. The pipeline downloads the data and predictions from their original sources.
+
 - TOP supplies the binary outcome labels and phase-specific train, validation, and test splits. [Pinned split CSVs](https://github.com/futianfan/clinical-trial-outcome-prediction/tree/d1f5c4af4fe3fc1d967f226811fafbf46a51e2bc/data), [non-commercial usage agreement](https://github.com/futianfan/clinical-trial-outcome-prediction#benchmark-usage-agreement)
 - ClinicalTrials.gov supplies study records joined to TOP by NCT ID. [ClinicalTrials.gov API v2](https://clinicaltrials.gov/data-api/api)
 - The HINT authors supply per-trial test predictions and published comparison scores. [Pinned predictions](https://github.com/futianfan/clinical-trial-outcome-prediction/tree/81e1861c03acb3e01d2d99b932c7d8b55d57e149/results), [HINT paper and Table 2](https://doi.org/10.1016/j.patter.2022.100445)
+
+The implementation adds a comparison on the exact same test trials. It joins the released HINT predictions by NCT ID and reports those scores as `hint_recomputed` in `metrics.csv`. The `HINT (published)` row uses the paper's Table 2. Its Phase I–III PR-AUC values are 0.567, 0.629, and 0.811, which differ from the values quoted in the approach PDF. The paper's Phase II and III test-set sizes also differ slightly from the released TOP splits. [HINT paper and Table 2](https://doi.org/10.1016/j.patter.2022.100445)
