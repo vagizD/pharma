@@ -1,0 +1,10 @@
+phase,split,published_cutoff,date_field,consistent_with_cutoff,inconsistent_with_cutoff,missing_or_ambiguous
+I,train,2014-01-01,registry_actual_completion,850,86,108
+I,valid,2014-01-01,registry_actual_completion,85,13,19
+I,test,2014-01-01,registry_start,627,0,0
+II,train,2014-01-01,registry_actual_completion,3283,313,409
+II,valid,2014-01-01,registry_actual_completion,369,39,38
+II,test,2014-01-01,registry_start,1653,1,0
+III,train,2014-01-01,registry_actual_completion,2576,222,296
+III,valid,2014-01-01,registry_actual_completion,287,24,33
+III,test,2014-01-01,registry_start,1146,0,0

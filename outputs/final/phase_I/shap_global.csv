@@ -1,0 +1,43 @@
+feature,mean_abs_shap,mean_signed_shap,unit
+eligibility_svd_2,0.04266136880398855,0.02902416607694445,raw_probability
+eligibility_svd_12,0.020460345211568347,-0.003107982687504768,raw_probability
+eligibility_svd_4,0.016020779881345305,-0.003110286714246552,raw_probability
+therapeutic_area_Neoplasms,0.014903622101244945,0.005541831419079305,raw_probability
+eligibility_svd_8,0.012686670749538293,0.0011189719854981153,raw_probability
+eligibility_svd_21,0.012273839867295242,-0.0009572887623953305,raw_probability
+eligibility_svd_29,0.011706069896624387,-0.00403921237169944,raw_probability
+eligibility_svd_14,0.010858186439170074,0.0008715340492454491,raw_probability
+eligibility_svd_11,0.009786041600873971,0.0024317422936303906,raw_probability
+eligibility_svd_16,0.009643425297362979,-0.0011762529227234064,raw_probability
+eligibility_svd_30,0.009377192703251727,0.0046283844405388954,raw_probability
+eligibility_svd_17,0.008807613150503787,-0.003127601409743481,raw_probability
+eligibility_svd_5,0.00856410531883728,0.0029591047868046012,raw_probability
+eligibility_svd_6,0.007990053235115356,-0.002298074858988826,raw_probability
+eligibility_svd_13,0.007646707097040462,0.004162132872253826,raw_probability
+eligibility_svd_10,0.005792372894446096,0.002629969939985776,raw_probability
+eligibility_svd_3,0.0055237084515836156,0.003383790704156513,raw_probability
+exclusion_count,0.004600479266936444,0.0028756234607383202,raw_probability
+eligibility_svd_18,0.003895356845021114,-0.0012776800140752815,raw_probability
+eligibility_svd_1,0.003673147943439634,0.00018836312608223684,raw_probability
+eligibility_svd_24,0.003479051022749409,0.0005989776732815049,raw_probability
+eligibility_svd_23,0.003109919896991953,0.0013395004599112187,raw_probability
+eligibility_svd_25,0.002607867082031754,-0.00023676826252272792,raw_probability
+therapeutic_area_Blood and immune,0.002569029413415897,0.000438885536893884,raw_probability
+therapeutic_area_Endocrine and metabolic,0.0025331165146269953,-0.00026006479973467644,raw_probability
+therapeutic_area_Injury and poisoning,0.0014628020481958707,-2.9987616803637882e-05,raw_probability
+num_drugs,0.001177002822705776,0.00011847779489872963,raw_probability
+therapeutic_area_Health status and encounters,0.0008875871640325422,-0.00016386110417506255,raw_probability
+therapeutic_area_Infectious and parasitic,0.00043018488746669547,3.2605652059828506e-05,raw_probability
+therapeutic_area_Respiratory,0.0002942559089201945,7.59942161554154e-05,raw_probability
+therapeutic_area_Circulatory,0.00024026638701541344,-5.536978039088945e-05,raw_probability
+therapeutic_area_Digestive,0.000234159202697704,-7.973672486483088e-05,raw_probability
+therapeutic_area_Eye,0.0001392272026207432,-6.64682247725978e-05,raw_probability
+therapeutic_area_Genitourinary,0.00013466263486860302,0.00011384635637933898,raw_probability
+therapeutic_area_Mental and behavioral,0.00012808295718961515,3.125954236975215e-05,raw_probability
+therapeutic_area_Nervous system,0.00010621626758011864,-7.0170316230144105e-06,raw_probability
+therapeutic_area_Skin,1.728061298390052e-05,-6.328555659066139e-06,raw_probability
+therapeutic_area_Musculoskeletal,1.2002456862593436e-20,-1.2002456862593436e-20,raw_probability
+therapeutic_area_External causes,0.0,0.0,raw_probability
+therapeutic_area_Signs and symptoms,0.0,0.0,raw_probability
+therapeutic_area_Perinatal,0.0,0.0,raw_probability
+therapeutic_area_Pregnancy and childbirth,0.0,0.0,raw_probability

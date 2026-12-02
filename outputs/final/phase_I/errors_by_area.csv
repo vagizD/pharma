@@ -1,0 +1,57 @@
+therapeutic_area,error,n
+Blood and immune,correct,5
+Blood and immune,false_negative,2
+Blood and immune,false_positive,3
+Circulatory,correct,14
+Circulatory,false_negative,2
+Circulatory,false_positive,4
+Congenital,correct,1
+Digestive,correct,21
+Digestive,false_negative,3
+Digestive,false_positive,6
+Endocrine and metabolic,correct,38
+Endocrine and metabolic,false_negative,1
+Endocrine and metabolic,false_positive,5
+External causes,correct,1
+External causes,false_positive,1
+Eye,correct,8
+Eye,false_negative,3
+Eye,false_positive,4
+Genitourinary,correct,5
+Genitourinary,false_negative,2
+Genitourinary,false_positive,1
+Health status and encounters,correct,31
+Health status and encounters,false_negative,3
+Health status and encounters,false_positive,16
+Infectious and parasitic,correct,18
+Infectious and parasitic,false_negative,2
+Infectious and parasitic,false_positive,7
+Injury and poisoning,correct,18
+Injury and poisoning,false_negative,3
+Injury and poisoning,false_positive,14
+Mental and behavioral,correct,10
+Mental and behavioral,false_negative,2
+Mental and behavioral,false_positive,7
+Musculoskeletal,correct,12
+Musculoskeletal,false_negative,2
+Musculoskeletal,false_positive,4
+Neoplasms,correct,122
+Neoplasms,false_negative,50
+Neoplasms,false_positive,87
+Nervous system,correct,20
+Nervous system,false_negative,3
+Nervous system,false_positive,6
+Perinatal,correct,4
+Perinatal,false_positive,1
+Pregnancy and childbirth,correct,3
+Pregnancy and childbirth,false_positive,1
+Respiratory,correct,15
+Respiratory,false_negative,1
+Respiratory,false_positive,6
+Signs and symptoms,correct,4
+Signs and symptoms,false_negative,1
+Signs and symptoms,false_positive,3
+Skin,correct,12
+Skin,false_negative,3
+Skin,false_positive,5
+Unknown,correct,1

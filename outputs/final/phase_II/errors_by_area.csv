@@ -1,0 +1,64 @@
+therapeutic_area,error,n
+Blood and immune,correct,21
+Blood and immune,false_negative,7
+Blood and immune,false_positive,14
+Circulatory,correct,34
+Circulatory,false_negative,14
+Circulatory,false_positive,17
+Congenital,correct,6
+Congenital,false_positive,1
+Digestive,correct,56
+Digestive,false_negative,8
+Digestive,false_positive,27
+Ear,correct,1
+Endocrine and metabolic,correct,102
+Endocrine and metabolic,false_negative,1
+Endocrine and metabolic,false_positive,32
+External causes,correct,6
+External causes,false_negative,1
+External causes,false_positive,3
+Eye,correct,38
+Eye,false_negative,1
+Eye,false_positive,15
+Genitourinary,correct,17
+Genitourinary,false_negative,2
+Genitourinary,false_positive,13
+Health status and encounters,correct,27
+Health status and encounters,false_negative,6
+Health status and encounters,false_positive,9
+Infectious and parasitic,correct,72
+Infectious and parasitic,false_negative,4
+Infectious and parasitic,false_positive,25
+Injury and poisoning,correct,29
+Injury and poisoning,false_negative,16
+Injury and poisoning,false_positive,7
+Mental and behavioral,correct,41
+Mental and behavioral,false_negative,19
+Mental and behavioral,false_positive,17
+Musculoskeletal,correct,41
+Musculoskeletal,false_negative,10
+Musculoskeletal,false_positive,9
+Neoplasms,correct,304
+Neoplasms,false_negative,204
+Neoplasms,false_positive,66
+Nervous system,correct,74
+Nervous system,false_negative,7
+Nervous system,false_positive,41
+Perinatal,correct,10
+Perinatal,false_positive,2
+Pregnancy and childbirth,correct,3
+Pregnancy and childbirth,false_negative,3
+Pregnancy and childbirth,false_positive,3
+Respiratory,correct,49
+Respiratory,false_negative,3
+Respiratory,false_positive,21
+Signs and symptoms,correct,11
+Signs and symptoms,false_negative,3
+Signs and symptoms,false_positive,6
+Skin,correct,49
+Skin,false_negative,5
+Skin,false_positive,16
+Special-purpose codes,correct,1
+Special-purpose codes,false_positive,1
+Unknown,correct,1
+Unknown,false_negative,2
