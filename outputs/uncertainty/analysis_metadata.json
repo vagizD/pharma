@@ -1,0 +1,62 @@
+{
+  "seed": 42,
+  "n_resamples": 2000,
+  "confidence": 0.95,
+  "method": "paired_stratified_percentile",
+  "resampling_unit": "trial within phase and outcome class",
+  "difference": "model_minus_reference; negative favors model for Brier, positive for AP and ROC-AUC",
+  "limitations": [
+    "Conditional on fixed fitted models, calibration mappings and observed class counts.",
+    "Does not include training variability, prevalence shift, label error or feature-timing uncertainty.",
+    "Assumes independent trials within each phase; phases are not pooled because IDs can overlap.",
+    "Pointwise intervals, not adjusted for multiple comparisons; inclusion of zero is not equivalence.",
+    "Post-hoc uncertainty analysis only; do not use the test results to retune or reselect models."
+  ],
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "matplotlib": "3.11.2"
+  },
+  "phases": {
+    "I": {
+      "prediction_file": "phase_I/test_predictions.csv",
+      "predictions_sha256": "a3cac42fcee61b2f2c0487ba97cf4130f87a2aee49a5e70c1735010c78774853",
+      "selection_sha256": "ecb637c91f6e2c7141377609aab57f716a371e00c3f335d5c5131c341593c2c3",
+      "raw_model": "random_forest",
+      "hint_available": true,
+      "n": 627,
+      "successes": 347,
+      "seed_sequence_entropy": [
+        42,
+        0
+      ]
+    },
+    "II": {
+      "prediction_file": "phase_II/test_predictions.csv",
+      "predictions_sha256": "eee5e5eac46150ca77a21d5f665422278de9b23ad375d2b0f4a2162dbe5a63bf",
+      "selection_sha256": "cf57afe54578b6040c4dcaeb90e68f10e7d147230b31c03126fd2ffe96eb2564",
+      "raw_model": "random_forest",
+      "hint_available": true,
+      "n": 1654,
+      "successes": 918,
+      "seed_sequence_entropy": [
+        42,
+        1
+      ]
+    },
+    "III": {
+      "prediction_file": "phase_III/test_predictions.csv",
+      "predictions_sha256": "87ece57ebe59556b8cd5c8f2e7b96ee8e45bb056f6468707d4335a209443ff34",
+      "selection_sha256": "62f1a3abc9c1be6b8c50ac9085d68e925cbb94971ef4bb74c01ebb5318fb6f39",
+      "raw_model": "random_forest",
+      "hint_available": true,
+      "n": 1146,
+      "successes": 859,
+      "seed_sequence_entropy": [
+        42,
+        2
+      ]
+    }
+  }
+}
